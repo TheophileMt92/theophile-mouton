@@ -41,6 +41,11 @@ a.tm-btn.ghost { background: transparent; color: #193747 !important; }
 
 <div class="tm-grid" id="tm-grid">
   <blockquote class="tm-card">
+    <div class="tm-text"><p>It was a pleasure to host Théophile at a working group I organized with Global Fishing Watch. Théo is a skilled and talented scientist, and he was a great addition to the group. He worked seamlessly with others, actively contributing to discussions, sharing ideas, and supporting his peers throughout.</p><p>I would definitely recommend working with Théo, and I hope our paths cross again soon!</p></div>
+    <button class="tm-toggle" type="button" hidden>Read more</button>
+    <footer><img src="/assets/img/testimonials/Luca_Marsaglia.jpg" alt="Dr. Luca Marsaglia"><span><b>Dr. Luca Marsaglia</b>Fisheries Analyst, Global Fishing Watch</span></footer>
+  </blockquote>
+  <blockquote class="tm-card">
     <div class="tm-text"><p>Théophile worked with me on a scientific project on the global conservation priorities of sharks. He led the project and worked independently while coordinating effectively with all collaborators, and consistently delivered on time.</p><p>He is a highly talented, rigorous scientist with outstanding data science skills and deep domain knowledge in biology and ecology. I’d happily work with him again.</p></div>
     <button class="tm-toggle" type="button" hidden>Read more</button>
     <footer><img src="/assets/img/testimonials/Daniele_Silvestro.jpg" alt="Dr. Daniele Silvestro"><span><b>Dr. Daniele Silvestro</b>Computational biologist, ETH Zurich</span></footer>
