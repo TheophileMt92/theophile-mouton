@@ -74,7 +74,7 @@ description: >
       <h3>The whole trip on one page</h3>
       <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, often with a reader discount, flights with dates and the departure airport already filled in, accommodation for the festival nights, and dance shoes from a partner brand.</p>
     </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons, classification tags and a partner dancewear brand"></a><figcaption>The Guaguancó Festival page: a discounted pass, flights, stays and a partner dancewear brand.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_full.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons, classification tags and a partner dancewear brand"></a><figcaption>The Guaguancó Festival page: a discounted pass, flights, stays and a partner dancewear brand.</figcaption></figure>
   </div>
 
   <div class="pr-row">
