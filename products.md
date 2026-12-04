@@ -45,7 +45,7 @@ description: >
 
 <p class="pr-lede">Alongside client work, I build automated products that sell themselves. Data pipelines keep the content accurate and up to date, Google and social media bring in the audience, and partner links turn visits into revenue, with very little day-to-day work once they are running.</p>
 
-<p class="pr-cta"><strong>Need something similar?</strong> I build fast, multilingual directories, dashboards and data-driven websites for organisations and projects. <a href="mailto:theophile.mouton92@gmail.com">Get in touch</a>.</p>
+<p class="pr-cta"><strong>Need something similar?</strong> I build fast, multilingual directories, dashboards and data-driven websites for organisations and projects, and I can also join an existing product team to work on data pipelines, search, SEO or growth. <a href="mailto:theophile.mouton92@gmail.com">Get in touch</a>.</p>
 
 <div class="pr-card">
   <p class="pr-meta">Founder, designer and developer &middot; live</p>
@@ -83,7 +83,7 @@ description: >
   <div class="pr-row">
     <div>
       <h3>Explore by map and filters</h3>
-      <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish.</p>
+      <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish, and is designed for both desktop and mobile, so dancers can plan a trip at home and check times, venues and bookings on their phone at the festival.</p>
     </div>
     <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with search, filters, world map and upcoming festivals"></a><figcaption>Search, filters, the world map and the list of upcoming festivals.</figcaption></figure>
   </div>
