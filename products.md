@@ -45,6 +45,18 @@ description: >
 .pr-trio { display: flex; gap: 1rem; align-items: flex-start; }
 .pr-trio .pr-shot { margin: 0; min-width: 0; text-align: center; }
 @media (max-width: 860px) { .pr-trio { flex-direction: column; } .pr-trio .pr-shot { flex: none !important; } }
+.pr-points li { cursor: pointer; border-radius: 3px; transition: background .2s; }
+.pr-points li.on { background: #fdf6ea; }
+.pr-slider { position: relative; border: 1px solid #d5dde2; border-radius: 6px; box-shadow: 0 6px 20px rgba(0,0,0,.10); overflow: hidden; background: #fafafa; }
+.pr-track { display: flex; transition: transform .45s ease; }
+.pr-slide { flex: 0 0 100%; aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; background: #fafafa; }
+.pr-slide img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.pr-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 38px; height: 38px; border-radius: 50%; border: 0; background: rgba(16,19,26,.78); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 0 0 3px; }
+.pr-nav:hover { background: #10131a; }
+.pr-nav.prev { left: 10px; } .pr-nav.next { right: 10px; }
+.pr-dots { position: absolute; bottom: 10px; left: 0; right: 0; display: flex; justify-content: center; gap: 7px; }
+.pr-dots button { width: 9px; height: 9px; border-radius: 50%; border: 0; padding: 0; background: #d4d4d4; cursor: pointer; }
+.pr-dots button.on { background: #e9a23b; }
 .pr-mobile { margin: 2.2rem 0 0; }
 .pr-phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; max-width: 760px; margin: 1rem auto 0; }
 .pr-phone { margin: 0; text-align: center; }
@@ -78,10 +90,15 @@ description: >
       <li><strong>The whole trip on one page:</strong> tickets (often discounted), flights and stays already filled in.</li>
       <li><strong>Map, filters and three languages:</strong> 150+ upcoming festivals in English, French and Spanish.</li>
     </ul>
-    <div class="pr-trio">
-      <figure class="pr-shot" style="flex: 1.49"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"></a><figcaption>Smart search</figcaption></figure>
-      <figure class="pr-shot" style="flex: 1.18"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons"></a><figcaption>Festival page</figcaption></figure>
-      <figure class="pr-shot" style="flex: 0.80"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with filters, world map and upcoming festivals"></a><figcaption>Filters and map</figcaption></figure>
+    <div class="pr-slider" id="prSlider">
+      <div class="pr-track">
+        <a class="pr-slide no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"></a>
+        <a class="pr-slide no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons" loading="lazy"></a>
+        <a class="pr-slide no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with filters, world map and upcoming festivals" loading="lazy"></a>
+      </div>
+      <button class="pr-nav prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+      <button class="pr-nav next" type="button" aria-label="Next screenshot">&#8250;</button>
+      <div class="pr-dots"><button type="button" aria-label="Smart search"></button><button type="button" aria-label="Festival page"></button><button type="button" aria-label="Filters and map"></button></div>
     </div>
   </div>
 
@@ -126,3 +143,27 @@ description: >
 
 
 </div>
+
+<script>
+(function () {
+  var root = document.getElementById('prSlider'); if (!root) return;
+  var track = root.querySelector('.pr-track'), dots = root.querySelectorAll('.pr-dots button');
+  var points = document.querySelectorAll('.pr-points li'), n = dots.length, i = 0, timer;
+  function go(k) {
+    i = (k + n) % n; track.style.transform = 'translateX(' + (-100 * i) + '%)';
+    dots.forEach(function (d, j) { d.classList.toggle('on', j === i); });
+    points.forEach(function (p, j) { p.classList.toggle('on', j === i); });
+  }
+  function restart() { clearInterval(timer); timer = setInterval(function () { go(i + 1); }, 5000); }
+  root.querySelector('.prev').addEventListener('click', function () { go(i - 1); restart(); });
+  root.querySelector('.next').addEventListener('click', function () { go(i + 1); restart(); });
+  dots.forEach(function (d, j) { d.addEventListener('click', function () { go(j); restart(); }); });
+  points.forEach(function (p, j) { p.addEventListener('click', function () { go(j); restart(); }); });
+  root.addEventListener('mouseenter', function () { clearInterval(timer); });
+  root.addEventListener('mouseleave', restart);
+  var x0 = null;
+  root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); } x0 = null; });
+  go(0); restart();
+})();
+</script>
