@@ -77,7 +77,7 @@ description: >
       <h3>The whole trip on one page</h3>
       <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, often with a reader discount, flights with dates and the departure airport already filled in, accommodation for the festival nights, and dance shoes from a partner brand.</p>
     </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_full.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons, classification tags and a partner dancewear brand"></a><figcaption>The Guaguancó Festival page: a discounted pass, flights, stays and a partner dancewear brand.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons and classification tags"></a><figcaption>The Guaguancó Festival page: a discounted pass, flights and stays side by side.</figcaption></figure>
   </div>
 
   <div class="pr-row">
@@ -85,7 +85,7 @@ description: >
       <h3>Explore by map and filters</h3>
       <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish.</p>
     </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore.jpg" alt="Festival list page with search, filters, world map and upcoming festivals"></a><figcaption>Search, filters, the world map and the list of upcoming festivals.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with search, filters, world map and upcoming festivals"></a><figcaption>Search, filters, the world map and the list of upcoming festivals.</figcaption></figure>
   </div>
 
   <div class="pr-cols">
