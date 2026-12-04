@@ -8,32 +8,34 @@ description: >
 ---
 
 <style>
-.pr { max-width: 1100px; margin: 0 auto; color: #24323b; }
+.pr { max-width: 1100px; margin: 0 auto; color: #404040; }
 .pr-lede { font-size: 1.05rem; line-height: 1.6; margin: 0 0 2rem; }
 .pr-card { border: 1px solid #dfe5e9; border-radius: 4px; background: #fff; padding: 1.5rem 1.5rem 1.7rem; margin-bottom: 2rem; }
-.pr-meta { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: #7d8d96; margin: 0 0 .35rem; }
-.pr-card h2 { margin: 0 0 .5rem; font-size: 1.55rem; color: #193747; border: 0; padding: 0; }
-.pr-tag { font-size: 1.02rem; line-height: 1.6; margin: 0 0 1rem; color: #44535c; }
+.pr-meta { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: #c9851f; margin: 0 0 .35rem; }
+.pr-card h2 { margin: 0 0 .5rem; font-size: 1.55rem; color: #171717; font-family: -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: -.01em; border: 0; padding: 0; }
+.pr-tag { font-size: 1.02rem; line-height: 1.6; margin: 0 0 1rem; color: #525252; }
 .pr-shot { margin: 0 0 1.4rem; }
 .pr-shot img { display: block; width: 100%; height: auto; border: 1px solid #d5dde2; border-radius: 6px; box-shadow: 0 6px 20px rgba(25,55,71,.12); }
-.pr-shot figcaption { font-size: .8rem; color: #5a6a74; margin-top: .5rem; }
+.pr-shot figcaption { font-size: .8rem; color: #737373; margin-top: .5rem; }
 .pr-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; align-items: center; margin: 2rem 0; }
 .pr-row.flip > :first-child { order: 2; }
 .pr-row .pr-shot { margin: 0; }
-.pr h3 { margin: 0 0 .5rem; font-size: 1.05rem; color: #193747; }
+.pr h3 { margin: 0 0 .5rem; font-size: 1.05rem; color: #171717; font-family: -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 700; }
+.pr strong { color: #171717; }
+.pr li::marker { color: #e9a23b; }
 .pr p, .pr li { font-size: .95rem; line-height: 1.6; }
 .pr p { margin: 0 0 .8rem; }
 .pr ul { margin: 0 0 .8rem; padding-left: 1.1rem; }
-.pr-why { border-left: 4px solid #e8a33d; background: #fdf8f0; padding: 1rem 1.2rem; margin: 0 0 2rem; font-size: 1rem; line-height: 1.6; }
+.pr-why { border-left: 4px solid #e9a23b; background: #fdf6ea; padding: 1rem 1.2rem; margin: 0 0 2rem; font-size: 1rem; line-height: 1.6; }
 .pr-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2.2rem; }
-.pr-col { background: #f4f7f9; border-radius: 4px; padding: 1.1rem 1.2rem; }
+.pr-col { background: #fafafa; border: 1px solid #ececec; border-top: 3px solid #e9a23b; border-radius: 4px; padding: 1.1rem 1.2rem; }
 .pr-col h3 { text-transform: uppercase; letter-spacing: .05em; font-size: .9rem; margin-bottom: .7rem; }
 .pr-col ul { padding-left: 1rem; margin: 0; }
 .pr-col li { font-size: .9rem; margin-bottom: .35rem; }
 .pr-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem; }
-.pr-chips span { font-size: .75rem; background: #fff; color: #193747; border: 1px solid #dfe5e9; border-radius: 999px; padding: .15rem .6rem; }
-.pr-btn { display: inline-block; background: #193747; color: #fff !important; padding: .5rem 1.1rem; border-radius: 3px; font-size: .9rem; text-decoration: none !important; margin: 0 0 1.4rem; }
-.pr-btn:hover { background: #2a5a74; }
+.pr-chips span { font-size: .75rem; background: #fff; color: #404040; border: 1px solid #d4d4d4; border-radius: 999px; padding: .15rem .6rem; }
+.pr-btn { display: inline-block; background: linear-gradient(#f3b85a, #e9a23b 55%, #dc932c); color: #171717 !important; font-weight: 600; padding: .5rem 1.1rem; border-radius: 3px; font-size: .9rem; text-decoration: none !important; margin: 0 0 1.4rem; }
+.pr-btn:hover { filter: brightness(1.05); }
 .pr-cta { border-left: 4px solid #193747; background: #f4f7f9; padding: .9rem 1.1rem; font-size: .97rem; line-height: 1.55; }
 @media (max-width: 860px) { .pr-row, .pr-cols { grid-template-columns: 1fr; } .pr-row.flip > :first-child { order: 0; } }
 </style>
@@ -70,9 +72,9 @@ description: >
   <div class="pr-row flip">
     <div>
       <h3>The whole trip on one page</h3>
-      <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, flights with dates and the departure airport already filled in, and accommodation for the festival nights.</p>
+      <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, often with a reader discount, flights with dates and the departure airport already filled in, accommodation for the festival nights, and dance shoes from a partner brand.</p>
     </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/benidormbeachfestival/"><img src="/assets/img/products/csf_festival.jpg" alt="Festival page with ticket, Skyscanner flight and Booking.com accommodation buttons and classification tags"></a><figcaption>A festival page: tickets, flights and stays side by side.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_festival.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons, classification tags and a partner dancewear brand"></a><figcaption>The Guaguancó Festival page: a discounted pass, flights, stays and a partner dancewear brand.</figcaption></figure>
   </div>
 
   <div class="pr-row">
