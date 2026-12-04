@@ -134,9 +134,10 @@ description: >
       <h3>How it's built</h3>
       <ul>
         <li>A spreadsheet-to-Python data pipeline that validates every entry before it goes live.</li>
-        <li>A fast static site deployed on Cloudflare Pages.</li>
+        <li>Code versioned on GitHub, with a GitHub Actions job that rebuilds the site every night, so past festivals drop off and dates stay current automatically.</li>
+        <li>A fast static site served worldwide by Cloudflare.</li>
       </ul>
-      <div class="pr-chips"><span>Astro</span><span>Tailwind CSS</span><span>MapLibre</span><span>Python</span><span>Cloudflare</span><span>i18n</span><span>SEO</span></div>
+      <div class="pr-chips"><span>Astro</span><span>Tailwind CSS</span><span>MapLibre</span><span>Python</span><span>GitHub Actions</span><span>Cloudflare</span><span>i18n</span><span>SEO</span></div>
     </div>
   </div>
 </div>
