@@ -38,6 +38,13 @@ description: >
 .pr-btn:hover { filter: brightness(1.05); }
 .pr-cta { border-left: 4px solid #e9a23b; background: #fdf6ea; padding: .9rem 1.1rem; font-size: .97rem; line-height: 1.55; margin: 0 0 1.6rem; color: #404040; }
 .pr-cta a { color: #171717; text-decoration-color: #e9a23b; }
+.pr-desktop { margin: 0 0 2rem; }
+.pr-points { list-style: none; padding: 0 !important; margin: .3rem 0 1.2rem !important; }
+.pr-points li { padding-left: 1.1rem; position: relative; margin-bottom: .3rem; }
+.pr-points li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: #e9a23b; }
+.pr-trio { display: flex; gap: 1rem; align-items: flex-start; }
+.pr-trio .pr-shot { margin: 0; min-width: 0; text-align: center; }
+@media (max-width: 860px) { .pr-trio { flex-direction: column; } .pr-trio .pr-shot { flex: none !important; } }
 .pr-mobile { margin: 2.2rem 0 0; }
 .pr-phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; max-width: 760px; margin: 1rem auto 0; }
 .pr-phone { margin: 0; text-align: center; }
@@ -64,35 +71,18 @@ description: >
 
   <p class="pr-why"><strong>Why it exists.</strong> Until now, planning a dance trip meant scrolling Instagram and opening dozens of festival pages to piece together dates, line-ups, venues, travel and prices. Cuban Salsa Festivals is the one website that accurately describes what each festival actually offers, and lets people combine travelling with dancing without the hassle: every festival checked, characterised and comparable in one place.</p>
 
-  <div class="pr-row">
-    <div>
-      <h3>Smart search and classification</h3>
-      <p>Every festival is classified by its focus, venue type, dance styles and activities. The search bar understands all of them at once, so people can search by:</p>
-      <ul>
-        <li><strong>destination:</strong> a city or a country;</li>
-        <li><strong>venue type:</strong> by the beach, hotel resort, city venue, outdoors;</li>
-        <li><strong>style:</strong> timba, son, casino, Afro-Cuban and more;</li>
-        <li><strong>activities:</strong> workshops, concerts, pool parties, boat parties;</li>
-        <li>or simply a festival name or a month.</li>
-      </ul>
+  <div class="pr-desktop">
+    <h3>On desktop</h3>
+    <ul class="pr-points">
+      <li><strong>Smart search across every festival:</strong> by destination, venue type, dance style or activity.</li>
+      <li><strong>The whole trip on one page:</strong> tickets (often discounted), flights and stays already filled in.</li>
+      <li><strong>Map, filters and three languages:</strong> 150+ upcoming festivals in English, French and Spanish.</li>
+    </ul>
+    <div class="pr-trio">
+      <figure class="pr-shot" style="flex: 1.49"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"></a><figcaption>Smart search</figcaption></figure>
+      <figure class="pr-shot" style="flex: 1.18"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons"></a><figcaption>Festival page</figcaption></figure>
+      <figure class="pr-shot" style="flex: 0.80"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with filters, world map and upcoming festivals"></a><figcaption>Filters and map</figcaption></figure>
     </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"></a><figcaption>Typing "beach" returns matching festival types and festivals.</figcaption></figure>
-  </div>
-
-  <div class="pr-row flip">
-    <div>
-      <h3>The whole trip on one page</h3>
-      <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, often with a reader discount, flights with dates and the departure airport already filled in, accommodation for the festival nights, and dance shoes from a partner brand.</p>
-    </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons and classification tags"></a><figcaption>The Guaguancó Festival page: a discounted pass, flights and stays side by side.</figcaption></figure>
-  </div>
-
-  <div class="pr-row">
-    <div>
-      <h3>Explore by map and filters</h3>
-      <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish, and is designed for both desktop and mobile, so dancers can plan a trip at home and check times, venues and bookings on their phone at the festival.</p>
-    </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with search, filters, world map and upcoming festivals"></a><figcaption>Search, filters, the world map and the list of upcoming festivals.</figcaption></figure>
   </div>
 
   <div class="pr-mobile">
