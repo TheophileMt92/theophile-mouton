@@ -38,6 +38,13 @@ description: >
 .pr-btn:hover { filter: brightness(1.05); }
 .pr-cta { border-left: 4px solid #e9a23b; background: #fdf6ea; padding: .9rem 1.1rem; font-size: .97rem; line-height: 1.55; margin: 0 0 1.6rem; color: #404040; }
 .pr-cta a { color: #171717; text-decoration-color: #e9a23b; }
+.pr-mobile { margin: 2.2rem 0 0; }
+.pr-phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; max-width: 760px; margin: 1rem auto 0; }
+.pr-phone { margin: 0; text-align: center; }
+.pr-phone a { display: block; background: #10131a; border-radius: 28px; padding: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.pr-phone img { display: block; width: 100%; height: auto; border-radius: 19px; }
+.pr-phone figcaption { font-size: .8rem; color: #737373; margin-top: .6rem; }
+@media (max-width: 860px) { .pr-phones { grid-template-columns: repeat(3, 1fr); gap: .6rem; } .pr-phone a { border-radius: 16px; padding: 5px; } .pr-phone img { border-radius: 11px; } }
 @media (max-width: 860px) { .pr-row, .pr-cols { grid-template-columns: 1fr; } .pr-row.flip > :first-child { order: 0; } }
 </style>
 
@@ -86,6 +93,16 @@ description: >
       <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish, and is designed for both desktop and mobile, so dancers can plan a trip at home and check times, venues and bookings on their phone at the festival.</p>
     </div>
     <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with search, filters, world map and upcoming festivals"></a><figcaption>Search, filters, the world map and the list of upcoming festivals.</figcaption></figure>
+  </div>
+
+  <div class="pr-mobile">
+    <h3>Designed for mobile too</h3>
+    <p>Most dancers discover festivals on their phone, so every page is built mobile-first: the same search, festival pages and booking links, laid out for one hand.</p>
+    <div class="pr-phones">
+      <figure class="pr-phone"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_m_home.jpg" alt="Cuban Salsa Festivals home page on a phone" loading="lazy"></a><figcaption>Home and search</figcaption></figure>
+      <figure class="pr-phone"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_m_festival.jpg" alt="Guaguancó Festival booking options on a phone" loading="lazy"></a><figcaption>Tickets, flights and stays</figcaption></figure>
+      <figure class="pr-phone"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_m_list.jpg" alt="Festival filters and map on a phone" loading="lazy"></a><figcaption>Filters and map</figcaption></figure>
+    </div>
   </div>
 
   <div class="pr-cols">
