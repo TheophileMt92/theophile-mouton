@@ -4,35 +4,38 @@ title: Products
 permalink: /products/
 hide_description: true
 description: >
-  Products built and run by Théophile Mouton, including Cuban Salsa Festivals, a multilingual guide to Cuban salsa festivals worldwide built with Astro, MapLibre and a Python data pipeline.
+  Products built and run by Théophile Mouton, including Cuban Salsa Festivals: the guide that lets dancers find, compare and book Cuban salsa festivals worldwide in one place.
 ---
 
 <style>
 .pr { max-width: 1100px; margin: 0 auto; color: #24323b; }
 .pr-lede { font-size: 1.05rem; line-height: 1.6; margin: 0 0 2rem; }
-.pr-card { border: 1px solid #dfe5e9; border-radius: 4px; background: #fff; overflow: hidden; margin-bottom: 2rem; }
-.pr-hero { display: block; width: 100%; height: auto; border-bottom: 1px solid #dfe5e9; }
-.pr-body { padding: 1.4rem 1.5rem 1.6rem; }
+.pr-card { border: 1px solid #dfe5e9; border-radius: 4px; background: #fff; padding: 1.5rem 1.5rem 1.7rem; margin-bottom: 2rem; }
 .pr-meta { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: #7d8d96; margin: 0 0 .35rem; }
-.pr-body h2 { margin: 0 0 .4rem; font-size: 1.5rem; color: #193747; border: 0; padding: 0; }
-.pr-tag { font-size: 1.02rem; line-height: 1.55; margin: 0 0 1.2rem; color: #44535c; }
-.pr-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 0 0 1.4rem; }
-.pr-stat { background: #f4f7f9; border-radius: 4px; padding: .8rem .9rem; text-align: center; }
-.pr-stat b { display: block; font-size: 1.5rem; color: #193747; line-height: 1.1; }
-.pr-stat span { font-size: .8rem; color: #5a6a74; }
-.pr-cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.6rem; align-items: start; }
-.pr-body h3 { margin: 0 0 .5rem; font-size: 1rem; color: #193747; text-transform: uppercase; letter-spacing: .05em; }
-.pr-body ul { margin: 0 0 1rem; padding-left: 1.1rem; font-size: .93rem; line-height: 1.6; }
-.pr-body p { font-size: .95rem; line-height: 1.6; margin: 0 0 1rem; }
-.pr-fig { margin: 0 0 1rem; }
-.pr-fig img { width: 100%; border: 1px solid #e6ebee; border-radius: 3px; display: block; }
-.pr-fig figcaption { font-size: .8rem; color: #5a6a74; margin-top: .4rem; }
-.pr-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.2rem; }
-.pr-chips span { font-size: .78rem; background: #eef2f4; color: #193747; border-radius: 999px; padding: .2rem .65rem; }
-.pr-btn { display: inline-block; background: #193747; color: #fff !important; padding: .5rem 1.1rem; border-radius: 3px; font-size: .9rem; text-decoration: none !important; }
+.pr-card h2 { margin: 0 0 .5rem; font-size: 1.55rem; color: #193747; border: 0; padding: 0; }
+.pr-tag { font-size: 1.02rem; line-height: 1.6; margin: 0 0 1rem; color: #44535c; }
+.pr-shot { margin: 0 0 1.4rem; }
+.pr-shot img { display: block; width: 100%; height: auto; border: 1px solid #d5dde2; border-radius: 6px; box-shadow: 0 6px 20px rgba(25,55,71,.12); }
+.pr-shot figcaption { font-size: .8rem; color: #5a6a74; margin-top: .5rem; }
+.pr-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; align-items: center; margin: 2rem 0; }
+.pr-row.flip > :first-child { order: 2; }
+.pr-row .pr-shot { margin: 0; }
+.pr h3 { margin: 0 0 .5rem; font-size: 1.05rem; color: #193747; }
+.pr p, .pr li { font-size: .95rem; line-height: 1.6; }
+.pr p { margin: 0 0 .8rem; }
+.pr ul { margin: 0 0 .8rem; padding-left: 1.1rem; }
+.pr-why { border-left: 4px solid #e8a33d; background: #fdf8f0; padding: 1rem 1.2rem; margin: 0 0 2rem; font-size: 1rem; line-height: 1.6; }
+.pr-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2.2rem; }
+.pr-col { background: #f4f7f9; border-radius: 4px; padding: 1.1rem 1.2rem; }
+.pr-col h3 { text-transform: uppercase; letter-spacing: .05em; font-size: .9rem; margin-bottom: .7rem; }
+.pr-col ul { padding-left: 1rem; margin: 0; }
+.pr-col li { font-size: .9rem; margin-bottom: .35rem; }
+.pr-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem; }
+.pr-chips span { font-size: .75rem; background: #fff; color: #193747; border: 1px solid #dfe5e9; border-radius: 999px; padding: .15rem .6rem; }
+.pr-btn { display: inline-block; background: #193747; color: #fff !important; padding: .5rem 1.1rem; border-radius: 3px; font-size: .9rem; text-decoration: none !important; margin: 0 0 1.4rem; }
 .pr-btn:hover { background: #2a5a74; }
 .pr-cta { border-left: 4px solid #193747; background: #f4f7f9; padding: .9rem 1.1rem; font-size: .97rem; line-height: 1.55; }
-@media (max-width: 860px) { .pr-cols { grid-template-columns: 1fr; } .pr-stats { grid-template-columns: 1fr 1fr 1fr; } .pr-stat b { font-size: 1.2rem; } }
+@media (max-width: 860px) { .pr-row, .pr-cols { grid-template-columns: 1fr; } .pr-row.flip > :first-child { order: 0; } }
 </style>
 
 <div class="pr">
@@ -40,35 +43,70 @@ description: >
 <p class="pr-lede">Alongside client work, I design, build and run my own data products, from the data model and pipeline to the live site, its content and its growth.</p>
 
 <div class="pr-card">
-  <a class="no-mark-external" href="https://cubansalsafestivals.com/"><img class="pr-hero" src="/assets/img/products/csf_home.jpg" alt="Home page of cubansalsafestivals.com: Every Cuban salsa festival worth travelling for"></a>
-  <div class="pr-body">
-    <p class="pr-meta">Founder, designer and developer &middot; live</p>
-    <h2>Cuban Salsa Festivals</h2>
-    <p class="pr-tag">The reference guide to Cuban salsa festivals worldwide: when and where they are, what each one is actually like, how to get there, and where to find tickets, flights and places to stay.</p>
+  <p class="pr-meta">Founder, designer and developer &middot; live</p>
+  <h2>Cuban Salsa Festivals</h2>
+  <p class="pr-tag">A worldwide guide to Cuban salsa festivals, built for dancers who travel: find the right festival, understand what it is really like, and book the whole trip from one page.</p>
+  <a class="pr-btn" href="https://cubansalsafestivals.com/">Visit cubansalsafestivals.com</a>
 
-    <div class="pr-stats">
-      <div class="pr-stat"><b>150+</b><span>upcoming festivals</span></div>
-      <div class="pr-stat"><b>40+</b><span>countries</span></div>
-      <div class="pr-stat"><b>3</b><span>languages: EN, FR, ES</span></div>
+  <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_home.jpg" alt="Home page of cubansalsafestivals.com"></a></figure>
+
+  <p class="pr-why"><strong>Why it exists.</strong> Until now, planning a dance trip meant scrolling Instagram and opening dozens of festival pages to piece together dates, line-ups, venues, travel and prices. Cuban Salsa Festivals is the one website that accurately describes what each festival actually offers, and lets people combine travelling with dancing without the hassle: every festival checked, characterised and comparable in one place.</p>
+
+  <div class="pr-row">
+    <div>
+      <h3>Smart search and classification</h3>
+      <p>Every festival is classified by its focus, venue type, dance styles and activities. The search bar understands all of them at once, so people can search by:</p>
+      <ul>
+        <li><strong>destination:</strong> a city or a country;</li>
+        <li><strong>venue type:</strong> by the beach, hotel resort, city venue, outdoors;</li>
+        <li><strong>style:</strong> timba, son, casino, Afro-Cuban and more;</li>
+        <li><strong>activities:</strong> workshops, concerts, pool parties, boat parties;</li>
+        <li>or simply a festival name or a month.</li>
+      </ul>
     </div>
+    <figure class="pr-shot"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"><figcaption>Typing "beach" returns matching festival types and festivals.</figcaption></figure>
+  </div>
 
-    <div class="pr-cols">
-      <div>
-        <h3>What I built</h3>
-        <ul>
-          <li><strong>A data pipeline:</strong> every festival edition is a row in a spreadsheet; a Python build script validates it and generates the site's data, so a broken entry fails the build instead of going live.</li>
-          <li><strong>A fast static site</strong> with Astro and Tailwind CSS, deployed on Cloudflare Pages.</li>
-          <li><strong>An interactive world map</strong> (MapLibre) with clustering, plus filters by month, country, style, venue and activities.</li>
-          <li><strong>A page for every festival,</strong> with dates, venue, nearest airport and station, prices, ticket discounts and nearby festivals.</li>
-          <li><strong>Three languages</strong> with proper multilingual SEO, a newsletter and saved favourites.</li>
-        </ul>
-        <p>The focus is accuracy rather than volume: each listing is checked and describes what the festival is really like, not just the organiser's marketing.</p>
-      </div>
-      <div>
-        <figure class="pr-fig"><img src="/assets/img/products/csf_map.jpg" alt="World map of upcoming Cuban salsa festivals with clustered pins"><figcaption>The festival map: upcoming festivals clustered by region.</figcaption></figure>
-        <div class="pr-chips"><span>Astro</span><span>Tailwind CSS</span><span>MapLibre</span><span>Python</span><span>Cloudflare Pages</span><span>SEO</span><span>i18n</span></div>
-        <a class="pr-btn" href="https://cubansalsafestivals.com/">Visit cubansalsafestivals.com</a>
-      </div>
+  <div class="pr-row flip">
+    <div>
+      <h3>The whole trip on one page</h3>
+      <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, flights with dates and the departure airport already filled in, and accommodation for the festival nights.</p>
+    </div>
+    <figure class="pr-shot"><img src="/assets/img/products/csf_festival.jpg" alt="Festival page with ticket, Skyscanner flight and Booking.com accommodation buttons and classification tags"><figcaption>A festival page: tickets, flights and stays side by side.</figcaption></figure>
+  </div>
+
+  <div class="pr-row">
+    <div>
+      <h3>Explore by map and filters</h3>
+      <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish.</p>
+    </div>
+    <figure class="pr-shot"><img src="/assets/img/products/csf_map.jpg" alt="Festival filters and world map with clustered festival pins"><figcaption>Filters and the world map of upcoming festivals.</figcaption></figure>
+  </div>
+
+  <div class="pr-cols">
+    <div class="pr-col">
+      <h3>Business model</h3>
+      <ul>
+        <li>Affiliate partnerships, with everything for the trip on one page: festival passes, flights, accommodation and a dance apparel brand.</li>
+        <li>A commission on each booking made through the site.</li>
+        <li>Exclusive ticket discounts negotiated with festivals, which bring readers back.</li>
+      </ul>
+    </div>
+    <div class="pr-col">
+      <h3>Growth and SEO</h3>
+      <ul>
+        <li>An SEO strategy built on one page per festival, country and style in three languages, targeting the searches dancers actually type.</li>
+        <li>Partnerships with festival organisers and international artists.</li>
+        <li>Backlinks from festival and artist websites, plus Instagram and a newsletter.</li>
+      </ul>
+    </div>
+    <div class="pr-col">
+      <h3>How it's built</h3>
+      <ul>
+        <li>A spreadsheet-to-Python data pipeline that validates every entry before it goes live.</li>
+        <li>A fast static site deployed on Cloudflare Pages.</li>
+      </ul>
+      <div class="pr-chips"><span>Astro</span><span>Tailwind CSS</span><span>MapLibre</span><span>Python</span><span>Cloudflare</span><span>i18n</span><span>SEO</span></div>
     </div>
   </div>
 </div>
