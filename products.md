@@ -82,7 +82,7 @@ description: >
       <h3>Explore by map and filters</h3>
       <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish.</p>
     </div>
-    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_map.jpg" alt="Festival filters and world map with clustered festival pins"></a><figcaption>Filters and the world map of upcoming festivals.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore.jpg" alt="Festival list page with search, filters, world map and upcoming festivals"></a><figcaption>Search, filters, the world map and the list of upcoming festivals.</figcaption></figure>
   </div>
 
   <div class="pr-cols">
