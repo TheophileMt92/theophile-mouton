@@ -86,19 +86,20 @@ description: >
   <div class="pr-desktop">
     <h3>On desktop</h3>
     <ul class="pr-points">
-      <li><strong>Smart search across every festival:</strong> by destination, venue type, dance style or activity.</li>
+      <li><strong>Themed collections and smart search:</strong> browse Timba, By the beach, Live concerts or Pool parties, or search by destination, venue type, style or activity.</li>
       <li><strong>The whole trip on one page:</strong> tickets (often discounted), flights and stays already filled in.</li>
       <li><strong>Map, filters and three languages:</strong> 150+ upcoming festivals in English, French and Spanish.</li>
     </ul>
     <div class="pr-slider" id="prSlider">
       <div class="pr-track">
-        <a class="pr-slide no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"></a>
-        <a class="pr-slide no-mark-external" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons" loading="lazy"></a>
-        <a class="pr-slide no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with filters, world map and upcoming festivals" loading="lazy"></a>
+        <a class="pr-slide no-mark-external" data-point="0" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_collections.jpg" alt="Home page collections of festivals: Timba, By the beach, With live concerts"></a>
+        <a class="pr-slide no-mark-external" data-point="0" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" loading="lazy" alt="Search bar suggesting festival types and festivals for the query beach"></a>
+        <a class="pr-slide no-mark-external" data-point="1" href="https://cubansalsafestivals.com/festivals/guaguancofestival/"><img src="/assets/img/products/csf_guaguanco_page.jpg" alt="Guaguancó Festival page with discounted ticket, Skyscanner flight and Booking.com accommodation buttons" loading="lazy"></a>
+        <a class="pr-slide no-mark-external" data-point="2" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_explore_list.jpg" alt="Festival list page with filters, world map and upcoming festivals" loading="lazy"></a>
       </div>
       <button class="pr-nav prev" type="button" aria-label="Previous screenshot">&#8249;</button>
       <button class="pr-nav next" type="button" aria-label="Next screenshot">&#8250;</button>
-      <div class="pr-dots"><button type="button" aria-label="Smart search"></button><button type="button" aria-label="Festival page"></button><button type="button" aria-label="Filters and map"></button></div>
+      <div class="pr-dots"><button type="button" aria-label="Themed collections"></button><button type="button" aria-label="Smart search"></button><button type="button" aria-label="Festival page"></button><button type="button" aria-label="Filters and map"></button></div>
     </div>
   </div>
 
@@ -148,17 +149,18 @@ description: >
 (function () {
   var root = document.getElementById('prSlider'); if (!root) return;
   var track = root.querySelector('.pr-track'), dots = root.querySelectorAll('.pr-dots button');
-  var points = document.querySelectorAll('.pr-points li'), n = dots.length, i = 0, timer;
+  var points = document.querySelectorAll('.pr-points li'), slides = root.querySelectorAll('.pr-slide'), n = dots.length, i = 0, timer;
   function go(k) {
     i = (k + n) % n; track.style.transform = 'translateX(' + (-100 * i) + '%)';
     dots.forEach(function (d, j) { d.classList.toggle('on', j === i); });
-    points.forEach(function (p, j) { p.classList.toggle('on', j === i); });
+    var pt = +slides[i].getAttribute('data-point');
+    points.forEach(function (p, j) { p.classList.toggle('on', j === pt); });
   }
   function restart() { clearInterval(timer); timer = setInterval(function () { go(i + 1); }, 5000); }
   root.querySelector('.prev').addEventListener('click', function () { go(i - 1); restart(); });
   root.querySelector('.next').addEventListener('click', function () { go(i + 1); restart(); });
   dots.forEach(function (d, j) { d.addEventListener('click', function () { go(j); restart(); }); });
-  points.forEach(function (p, j) { p.addEventListener('click', function () { go(j); restart(); }); });
+  points.forEach(function (p, j) { p.addEventListener('click', function () { for (var k = 0; k < n; k++) { if (+slides[k].getAttribute('data-point') === j) { go(k); break; } } restart(); }); });
   root.addEventListener('mouseenter', function () { clearInterval(timer); });
   root.addEventListener('mouseleave', restart);
   var x0 = null;
