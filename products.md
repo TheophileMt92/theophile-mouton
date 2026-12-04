@@ -40,7 +40,7 @@ description: >
 <p class="pr-lede">Alongside client work, I design, build and run my own data products, from the data model and pipeline to the live site, its content and its growth.</p>
 
 <div class="pr-card">
-  <a href="https://cubansalsafestivals.com/"><img class="pr-hero" src="/assets/img/products/csf_home.jpg" alt="Home page of cubansalsafestivals.com: Every Cuban salsa festival worth travelling for"></a>
+  <a class="no-mark-external" href="https://cubansalsafestivals.com/"><img class="pr-hero" src="/assets/img/products/csf_home.jpg" alt="Home page of cubansalsafestivals.com: Every Cuban salsa festival worth travelling for"></a>
   <div class="pr-body">
     <p class="pr-meta">Founder, designer and developer &middot; live</p>
     <h2>Cuban Salsa Festivals</h2>
