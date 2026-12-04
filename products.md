@@ -40,7 +40,7 @@ description: >
 
 <div class="pr">
 
-<p class="pr-lede">Alongside client work, I design, build and run my own data products, from the data model and pipeline to the live site, its content and its growth.</p>
+<p class="pr-lede">Alongside client work, I design, build and run data products, from the data model and pipeline to the live site, its content and its growth.</p>
 
 <div class="pr-card">
   <p class="pr-meta">Founder, designer and developer &middot; live</p>
@@ -64,7 +64,7 @@ description: >
         <li>or simply a festival name or a month.</li>
       </ul>
     </div>
-    <figure class="pr-shot"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"><figcaption>Typing "beach" returns matching festival types and festivals.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_search.jpg" alt="Search bar suggesting festival types and festivals for the query beach"></a><figcaption>Typing "beach" returns matching festival types and festivals.</figcaption></figure>
   </div>
 
   <div class="pr-row flip">
@@ -72,7 +72,7 @@ description: >
       <h3>The whole trip on one page</h3>
       <p>Each festival page combines an honest description, dates, venue, map, nearest airport and nearby festivals with everything needed to go: the official ticket page, flights with dates and the departure airport already filled in, and accommodation for the festival nights.</p>
     </div>
-    <figure class="pr-shot"><img src="/assets/img/products/csf_festival.jpg" alt="Festival page with ticket, Skyscanner flight and Booking.com accommodation buttons and classification tags"><figcaption>A festival page: tickets, flights and stays side by side.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/benidormbeachfestival/"><img src="/assets/img/products/csf_festival.jpg" alt="Festival page with ticket, Skyscanner flight and Booking.com accommodation buttons and classification tags"></a><figcaption>A festival page: tickets, flights and stays side by side.</figcaption></figure>
   </div>
 
   <div class="pr-row">
@@ -80,7 +80,7 @@ description: >
       <h3>Explore by map and filters</h3>
       <p>An interactive world map shows every upcoming festival, and filters by month, country, focus, style, venue and activities narrow the list in a click, including festivals with a ticket discount for our readers. The whole site works in English, French and Spanish.</p>
     </div>
-    <figure class="pr-shot"><img src="/assets/img/products/csf_map.jpg" alt="Festival filters and world map with clustered festival pins"><figcaption>Filters and the world map of upcoming festivals.</figcaption></figure>
+    <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/festivals/"><img src="/assets/img/products/csf_map.jpg" alt="Festival filters and world map with clustered festival pins"></a><figcaption>Filters and the world map of upcoming festivals.</figcaption></figure>
   </div>
 
   <div class="pr-cols">
