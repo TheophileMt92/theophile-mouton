@@ -36,13 +36,16 @@ description: >
 .pr-chips span { font-size: .75rem; background: #fff; color: #404040; border: 1px solid #d4d4d4; border-radius: 999px; padding: .15rem .6rem; }
 .pr-btn { display: inline-block; background: linear-gradient(#f3b85a, #e9a23b 55%, #dc932c); color: #171717 !important; font-weight: 600; padding: .5rem 1.1rem; border-radius: 3px; font-size: .9rem; text-decoration: none !important; margin: 0 0 1.4rem; }
 .pr-btn:hover { filter: brightness(1.05); }
-.pr-cta { border-left: 4px solid #193747; background: #f4f7f9; padding: .9rem 1.1rem; font-size: .97rem; line-height: 1.55; }
+.pr-cta { border-left: 4px solid #e9a23b; background: #fdf6ea; padding: .9rem 1.1rem; font-size: .97rem; line-height: 1.55; margin: 0 0 1.6rem; color: #404040; }
+.pr-cta a { color: #171717; text-decoration-color: #e9a23b; }
 @media (max-width: 860px) { .pr-row, .pr-cols { grid-template-columns: 1fr; } .pr-row.flip > :first-child { order: 0; } }
 </style>
 
 <div class="pr">
 
 <p class="pr-lede">Alongside client work, I design, build and run data products, from the data model and pipeline to the live site, its content and its growth.</p>
+
+<p class="pr-cta"><strong>Need something similar?</strong> I build fast, multilingual directories, dashboards and data-driven websites for organisations and projects. <a href="mailto:theophile.mouton92@gmail.com">Get in touch</a>.</p>
 
 <div class="pr-card">
   <p class="pr-meta">Founder, designer and developer &middot; live</p>
@@ -113,6 +116,6 @@ description: >
   </div>
 </div>
 
-<p class="pr-cta"><strong>Need something similar?</strong> I build fast, multilingual directories, dashboards and data-driven websites for organisations and projects. <a href="mailto:theophile.mouton92@gmail.com">Get in touch</a>.</p>
+
 
 </div>
