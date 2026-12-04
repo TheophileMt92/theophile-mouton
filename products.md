@@ -50,7 +50,7 @@ description: >
   <p class="pr-tag">A worldwide guide to Cuban salsa festivals, built for dancers who travel: find the right festival, understand what it is really like, and book the whole trip from one page.</p>
   <a class="pr-btn" href="https://cubansalsafestivals.com/">Visit cubansalsafestivals.com</a>
 
-  <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_home.jpg" alt="Home page of cubansalsafestivals.com"></a></figure>
+  <figure class="pr-shot"><a class="no-mark-external" href="https://cubansalsafestivals.com/"><img src="/assets/img/products/csf_home_full.jpg" alt="Home page of cubansalsafestivals.com"></a></figure>
 
   <p class="pr-why"><strong>Why it exists.</strong> Until now, planning a dance trip meant scrolling Instagram and opening dozens of festival pages to piece together dates, line-ups, venues, travel and prices. Cuban Salsa Festivals is the one website that accurately describes what each festival actually offers, and lets people combine travelling with dancing without the hassle: every festival checked, characterised and comparable in one place.</p>
 
