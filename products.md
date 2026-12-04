@@ -43,7 +43,7 @@ description: >
 
 <div class="pr">
 
-<p class="pr-lede">Alongside client work, I design, build and run data products, from the data model and pipeline to the live site, its content and its growth.</p>
+<p class="pr-lede">Alongside client work, I build automated products that sell themselves. Data pipelines keep the content accurate and up to date, Google and social media bring in the audience, and partner links turn visits into revenue, with very little day-to-day work once they are running.</p>
 
 <p class="pr-cta"><strong>Need something similar?</strong> I build fast, multilingual directories, dashboards and data-driven websites for organisations and projects. <a href="mailto:theophile.mouton92@gmail.com">Get in touch</a>.</p>
 
